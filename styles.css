@@ -1,0 +1,470 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+}
+
+
+/* design specifications */
+:root {
+    /* Colors */
+    --color-cream: #f7f5ef;
+    --color-sage: #aab38d;
+    --color-charcoal: #404040;
+    --color-red: #8e2921;
+    --color-ink: #171717;
+    --color-white: #ffffff;
+    --color-gold: #e7ca74;
+
+    /* Fonts */
+    --font-heading: "League Spartan", "Helvetica Neue", Arial, sans-serif;
+    --font-body: "DM Serif Text", Georgia, "Times New Roman", serif;
+    --font-mono: "DM Mono", "Courier New", monospace;
+    --font-script: "Borel", "Brush Script MT", cursive;
+
+    /* Layout */
+    --gutter: 102px;
+    --column-width: 624px;
+    --wide-width: 1190px;
+    --image-radius: 4px;
+}
+
+
+/* base styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: #000000;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: 0.8px;
+    overflow-wrap: break-word;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-red);
+    outline-offset: 3px;
+}
+
+::selection {
+    background-color: var(--color-sage);
+}
+
+.page-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+}
+
+
+/* header and navigation sa website*/
+.site-header {
+    padding-top: 100px;
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--color-ink);
+}
+
+.brand {
+    font-family: var(--font-script);
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: var(--color-red);
+}
+
+.site-nav {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    display: flex;
+    gap: 36px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav-links a {
+    font-family: var(--font-mono);
+    font-size: 20px;
+    letter-spacing: -1px;
+    color: #000000;
+}
+
+.nav-links a:hover {
+    color: var(--color-red);
+}
+
+.search-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 2px 20px 2px 14px;
+    background-color: var(--color-gold);
+    border: 1px solid var(--color-ink);
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background-color: var(--color-sage);
+}
+
+.search-btn svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+}
+
+.search-label {
+    display: inline;
+}
+
+
+/* article */
+.article {
+    max-width: var(--column-width);
+    margin: 34px auto 0;
+}
+
+.eyebrow {
+    font-family: var(--font-mono);
+    font-size: 16px;
+    text-transform: uppercase;
+    color: var(--color-charcoal);
+}
+
+.article h1 {
+    margin-top: 8px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: #000000;
+}
+
+.subtitle {
+    margin-top: 16px;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--color-charcoal);
+}
+
+/* line sa intro tapos ang dako na font para sa first letter sa intro */
+.intro {
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 1px solid var(--color-ink);
+    color: var(--color-charcoal);
+}
+
+.intro::first-letter {
+    font-size: 50px;
+    line-height: 1;
+}
+
+.article-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 56px;
+}
+
+.article-section h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 1.15;
+    letter-spacing: 1.4px;
+    color: var(--color-charcoal);
+}
+
+.article-section p {
+    color: #000000;
+}
+
+/* images ug ang "Image by Apple" credit */
+.figure {
+    width: 100%;
+    max-width: 554px;
+    margin: 0 auto;
+}
+
+.figure img {
+    width: 100%;
+    aspect-ratio: 554 / 408;
+    object-fit: cover;
+    border: 1px solid #000000;
+    border-radius: var(--image-radius);
+}
+
+.figure--plain img {
+    border: 0;
+}
+
+.figure--lead {
+    order: -1;
+    margin-bottom: 8px;
+}
+
+.credit {
+    margin-top: 12px;
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--color-charcoal);
+}
+
+.conclusion h2 {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: 0.8px;
+    color: var(--color-charcoal);
+}
+
+
+/* dividers */
+hr {
+    max-width: 1141px;
+    margin: 48px auto 0;
+    border: 0;
+    border-top: 1px solid var(--color-ink);
+}
+
+/* The design has no line above the footer */
+main > hr:last-child {
+    display: none;
+}
+
+
+/* about me */
+.wide {
+    max-width: var(--wide-width);
+    margin: 28px auto 0;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: var(--color-charcoal);
+}
+
+.about-body {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 16px;
+}
+
+.about-photo {
+    flex: none;
+    width: 158px;
+    height: 158px;
+    object-fit: cover;
+    border: 1px solid #000000;
+    border-radius: var(--image-radius);
+}
+
+.about-body p {
+    max-width: 420px;
+    text-align: justify;
+    color: var(--color-charcoal);
+}
+
+
+/* para sa featured photography */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.photo-grid img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border: 1px solid #000000;
+    border-radius: var(--image-radius);
+}
+
+.photo-grid .photo--bottom {
+    object-position: center bottom;
+}
+
+
+/* footer */
+.site-footer {
+    margin-top: 88px;
+    padding: 52px 24px;
+    background-color: rgba(231, 202, 116, 0.5);
+    text-align: center;
+}
+
+.site-footer p {
+    font-family: var(--font-mono);
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: 0.8px;
+    color: #000000;
+    overflow-wrap: anywhere;
+}
+
+.site-footer p + p {
+    margin-top: 11px;
+}
+
+
+/* sa tablet */
+@media (max-width: 1023px) {
+    :root {
+        --gutter: 48px;
+    }
+
+    .site-header {
+        padding-top: 64px;
+    }
+
+    .nav-links {
+        gap: 28px;
+    }
+}
+
+
+/* sa mobile*/
+@media (max-width: 767px) {
+    :root {
+        --gutter: 24px;
+    }
+
+    .site-header {
+        padding-top: 52px;
+    }
+
+    .header-inner {
+        padding-bottom: 8px;
+    }
+
+    .brand {
+        flex: 0 0 100%;
+    }
+
+    .site-nav {
+        flex: 0 0 100%;
+        margin-top: 6px;
+    }
+
+    .nav-links {
+        gap: 24px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .search-btn {
+        padding: 6px;
+        border-radius: 8px;
+    }
+
+    .search-label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+
+    /* Article */
+    .article {
+        margin-top: 14px;
+    }
+
+    .article-section {
+        margin-top: 40px;
+    }
+
+    .figure img {
+        aspect-ratio: 332 / 202;
+    }
+
+    /* About + photos */
+    .section-title {
+        font-size: 16px;
+    }
+
+    .about-body {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .photo-grid {
+        gap: 8px;
+        margin-top: 16px;
+    }
+
+    .photo-grid img {
+        aspect-ratio: 110 / 116;
+    }
+
+    /* Footer */
+    .site-footer {
+        margin-top: 64px;
+        padding: 22px 24px;
+    }
+
+    .site-footer p + p {
+        margin-top: 6px;
+    }
+}

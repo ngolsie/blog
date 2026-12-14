@@ -1,50 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
-    
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Blog blog blog website</title>
+    <title> ngolsiedotcom</title>
     <!-- title element -->
     <!-- for the tab name ra diay ni sha haha -->
+
+    <!-- Fonts from the design specs sa figma: League Spartan, DM Serif Text, DM Mono, Borel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Borel&family=DM+Mono&family=DM+Serif+Text&family=League+Spartan:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Main styles -->
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <h1> It just works — The Apple way at least.</h1>
-    <h4> The magic of the ecosystem as they say. </h4>
-<br>
-    <p>I've always heard people say that "with Apple devices, everything just works." and I never really believed it, well how and what works exactly? I kept telling myself about that, as a person that knows how to operate both Android and iOS, and daily driving an Android back then, I always thought to myself "but iOS and Apple devices are just inferior! They don't have as many features and customizability built in? How does everything work?!” And I was proven wrong.
-</p>
-    <h2> 1. Setup process</h2>
-    <img src="images/quickstart.png" alt="Quick StartSetup between two devices" height="300" title="Quick Start Setup process on a new iPhone.">
-       <h5> Image by Apple</h5>
-    <p>The setup is very straightforward, it starts with you signing into the new device and then the new device will boot either as a continuation of your current phone or a brand new experience if you choose not to transfer.</p>
-<br>
-    <h2> 2. Continuity Features</h2>
-    <p>Continuity is a very big deal with Apple and how each device works alongside each other.</p>
-    <img src="images/Continuity.PNG" alt="Continuity features between devices" height="300" title="A photo of Apple devices working together with the Continuity Feature">
-            <h5> Image by Apple</h5>
-    <p>Features like Universal Clipboard let's you copy a text, image, or a content from your Mac to your iPhone or iPad, just paste using another device whenever it's nearby!
-<br>
-    <h2> 3. AirPods Continuity</h2>
-    <p>This is more or less in the umbrella of Continuity as a whole.</p>
-    <img src="images/AirPodsSwitch.jpg" alt="AirPods Continuity between devices" height="200" title="AirPods moved to Mac when automatic switching is used between devices.">
-    <p>One device to another without any settings, and everything just works. If you are wearing AirPods and consuming media on your iPad, and you decide to take a call using your iPhone, your AirPods have the ability to switch audio inputs from iPad to iPhone, all without a hiccup.</p>                                    
-<br>
-    <h2> 4. Hardware and Software in Tandem.</h2>
-    <p>And of course, let's not forget the hardware and how it is designed and how software engineers worked in order to make hardware and software seamless.</p>
-    <img src="images/CameraApp.jpg" alt="Camera App on iPhone" height="300" title="Camera App on iPhone showing an immersive full screen view.">
-          <h5> Image by Apple</h5>
-    <p>The camera app on an iPhone has always been my favorite, aside from the exceptional quality it produces, the design and how immersive it is also plays a role, Apple's software engineers never miss out, that's one thing they always do. In the camera app, you are greeted with a full screen experience of the viewfinder, but what you see is a combination of the ultra-wide camera and the main camera working in tandem. This feature is called "View Outside the Frame", the ultra-wide camera acts as a peripheral vision of what the other camera sees, while the main camera is in the center and only captures what's inside the frame! It really is a nice implementation of the viewfinder. It also gives a zero-lag camera transition as the cameras are already active.
-</p>
-<br>
-<img src="images/DynamicIsland.jpg" alt="Dynamic Island on iPhone 14 Pro" height="300" title="Dynamic Island on iPhone 14 Pro.">
-          <h5> Image by Apple</h5>
-    <p>And the infamous Dynamic Island, the very obvious. With the OLED displays of iPhones and the pill shaped cut out, Apple of course did their thing where they sprinkle the system alerts into the pill, and it also uses the Live Activities API which lets apps display relevant information that is present.
+
+<body id="top">
+
+    <!-- Header and navigation same sa figma design. -->
+    <header class="site-header page-container">
+        <div class="header-inner">
+            <a class="brand" href="#top">Brent Bunye</a>
+            <nav class="site-nav" aria-label="Main">
+                <ul class="nav-links">
+                    <li><a href="#article">Article</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#photos">Photos</a></li>
+                </ul>
+                <button class="search-btn" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                        <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+                    </svg>
+                    <span class="search-label">Search</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+
+        <article id="article" class="article">
+            <p class="eyebrow">Phase 1 · Article</p>
+            <h1> It just works — The Apple way at least.</h1>
+            <h4 class="subtitle"> The magic of the ecosystem as they say. </h4>
+
+            <p class="intro">I've always heard people say that "with Apple devices, everything just works." and I never really believed it, well how and what works exactly? I kept telling myself about that, as a person that knows how to operate both Android and iOS, and daily driving an Android back then, I always thought to myself "but iOS and Apple devices are just inferior! They don't have as many features and customizability built in? How does everything work?!” And I was proven wrong.
+            </p>
+
+            <section class="article-section">
+                <h2> 1. Setup process</h2>
+                <div class="figure figure--lead">
+                    <img src="images/ios-18-quickstart.png" alt="Quick StartSetup between two devices" title="Quick Start Setup process on a new iPhone.">
+                    <h5 class="credit"> Image by Apple</h5>
+                </div>
+                <p>The setup is very straightforward, it starts with you signing into the new device and then the new device will boot either as a continuation of your current phone or a brand new experience if you choose not to transfer.</p>
+            </section>
+
+            <section class="article-section">
+                <h2> 2. Continuity Features</h2>
+                <p>Continuity is a very big deal with Apple and how each device works alongside each other.</p>
+                <div class="figure figure--lead">
+                    <img src="images/Continuity.PNG" alt="Continuity features between devices" title="A photo of Apple devices working together with the Continuity Feature">
+                    <h5 class="credit"> Image by Apple</h5>
+                </div>
+                <p>Features like Universal Clipboard let's you copy a text, image, or a content from your Mac to your iPhone or iPad, just paste using another device whenever it's nearby!</p>
+            </section>
+
+            <section class="article-section">
+                <h2> 3. AirPods Continuity</h2>
+                <p>This is more or less in the umbrella of Continuity as a whole.</p>
+                <div class="figure figure--lead">
+                    <img src="images/AirPodsSwitch.jpg" alt="AirPods Continuity between devices" title="AirPods moved to Mac when automatic switching is used between devices.">
+                </div>
+                <p>One device to another without any settings, and everything just works. If you are wearing AirPods and consuming media on your iPad, and you decide to take a call using your iPhone, your AirPods have the ability to switch audio inputs from iPad to iPhone, all without a hiccup.</p>
+            </section>
+
+            <section class="article-section">
+                <h2> 4. Hardware and Software in Tandem.</h2>
+                <p>And of course, let's not forget the hardware and how it is designed and how software engineers worked in order to make hardware and software seamless.</p>
+                <div class="figure figure--lead">
+                    <img src="images/CameraApp.JPG" alt="Camera App on iPhone" title="Camera App on iPhone showing an immersive full screen view.">
+                    <h5 class="credit"> Image by Apple</h5>
+                </div>
+                <p>The camera app on an iPhone has always been my favorite, aside from the exceptional quality it produces, the design and how immersive it is also plays a role, Apple's software engineers never miss out, that's one thing they always do. In the camera app, you are greeted with a full screen experience of the viewfinder, but what you see is a combination of the ultra-wide camera and the main camera working in tandem. This feature is called "View Outside the Frame", the ultra-wide camera acts as a peripheral vision of what the other camera sees, while the main camera is in the center and only captures what's inside the frame! It really is a nice implementation of the viewfinder. It also gives a zero-lag camera transition as the cameras are already active.
+                </p>
+                <div class="figure figure--plain">
+                    <img src="images/DynamicIsland.JPG" alt="Dynamic Island on iPhone 14 Pro" title="Dynamic Island on iPhone 14 Pro.">
+                    <h5 class="credit"> Image by Apple</h5>
+                </div>
+                <p>And the infamous Dynamic Island, the very obvious. With the OLED displays of iPhones and the pill shaped cut out, Apple of course did their thing where they sprinkle the system alerts into the pill, and it also uses the Live Activities API which lets apps display relevant information that is present.
 We pretty much know all of this by now, all about Dynamic Island, but it's so fluid and integrated that even if it expands as it displays information, it just feels natural.
-</p>
-<br> 
-    <h2> To conclude...</h2>
-    <p>Apple devices has always shown that the integration of hardware and software can create a seamless and intuitive user experience. And although it might seem a little biased coming from my experience, it's undeniable that the synergy between hardware and software is what makes Apple devices so special.</p>
+                </p>
+            </section>
+
+            <section class="article-section conclusion">
+                <h2> To conclude...</h2>
+                <p>Apple devices has always shown that the integration of hardware and software can create a seamless and intuitive user experience. And although it might seem a little biased coming from my experience, it's undeniable that the synergy between hardware and software is what makes Apple devices so special.</p>
+            </section>
+        </article>
+
+        <hr>
+
+        <section id="about" class="wide about">
+            <h3 class="section-title"> ABOUT ME:</h3>
+            <div class="about-body">
+                <img class="about-photo" src="images/IMG_4248.jpg" alt="A photo of me" title="A photo of me.">
+                <p>I am an Information Technology Student currently studying at Caraga State University. I like all kinds of technology, and I also take photos and appreciate nature.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="photos" class="wide photos">
+            <h3 class="section-title"> FEATURED PHOTOGRAPHY:</h3>
+            <div class="photo-grid">
+                <img class="photo--bottom" src="images/IMG_8470.jpg" alt="Photo of a sunset." title="Featured Photography">
+                <img class="photo--bottom" src="images/IMG_1344.jpg" alt="Photo of a tree in a blue sky." title="Featured Photography">
+                <img class="photo--bottom" src="images/IMG_0783.jpg" alt="Silhouette of lights around the building." title="Featured Photography">
+                <img src="images/IMG_3982.jpg" alt="Photo of a school campus." title="Featured Photography">
+                <img class="photo--bottom" src="images/F26C0354-96C1-4F9C-959D-D9517100D8FA.jpg" alt="Photo of a long exposure lights." title="Featured Photography">
+                <img src="images/IMG_7154.JPG" alt="Photo of a sunset on a beach." title="Featured Photography">
+            </div>
+        </section>
+
+        <hr>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 ngolsie. All rights reserved.</p>
+        <p>email: brent.bunye@carsu.edu.ph</p>
+    </footer>
+
 </body>
 
 </html>
